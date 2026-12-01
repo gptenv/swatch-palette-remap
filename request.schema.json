@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "source": {
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "hex": {
+            "type": "string",
+            "pattern": "^#[\\da-fA-F]{6}$"
+          }
+        },
+        "required": [
+          "id",
+          "hex"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "palette": {
+      "minItems": 1,
+      "maxItems": 120,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "hex": {
+            "type": "string",
+            "pattern": "^#[\\da-fA-F]{6}$"
+          }
+        },
+        "required": [
+          "id",
+          "hex"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "max_channel_distance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 442
+    }
+  },
+  "required": [
+    "source",
+    "palette",
+    "max_channel_distance"
+  ],
+  "additionalProperties": false
+}

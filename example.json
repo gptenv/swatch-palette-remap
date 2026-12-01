@@ -1,0 +1,41 @@
+{
+  "request": {
+    "source": [
+      {
+        "id": "a",
+        "hex": "#0F1012"
+      },
+      {
+        "id": "b",
+        "hex": "#ffffff"
+      }
+    ],
+    "palette": [
+      {
+        "id": "dark",
+        "hex": "#101010"
+      },
+      {
+        "id": "neutral",
+        "hex": "#808080"
+      }
+    ],
+    "max_channel_distance": 10
+  },
+  "result": {
+    "mapped": [
+      {
+        "source": "a",
+        "palette": "dark",
+        "distance": 2.24
+      }
+    ],
+    "unmapped": [
+      {
+        "source": "b",
+        "nearest": "neutral",
+        "distance": 219.97
+      }
+    ]
+  }
+}
